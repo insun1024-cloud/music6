@@ -1524,7 +1524,7 @@ button { font: inherit; color: inherit; }
   .hero-copy { text-align: center; padding-left: 0; }
   .hero-eyebrow { justify-content: center; }
   .hero-eyebrow .hair { display: none; }
-  .hero-rule { background: linear-gradient(90deg, rgba(201, 169, 110, 0), var(--gold), rgba(201, 169, 110, 0)); }
+  .hero-rule { margin-inline: auto; background: linear-gradient(90deg, rgba(201, 169, 110, 0), var(--gold), rgba(201, 169, 110, 0)); }
 }
 
 @media (max-width: 900px) {
