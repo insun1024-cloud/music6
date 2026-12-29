@@ -98,7 +98,7 @@
   }
 
   /* ---------- Scroll spy ---------- */
-  var navLinks = Array.prototype.slice.call(doc.querySelectorAll(".primary-nav a[data-nav]"));
+  var navLinks = Array.prototype.slice.call(doc.querySelectorAll(".header-nav a[data-nav]"));
   var spySections = navLinks
     .map(function (a) { return doc.getElementById(a.getAttribute("data-nav")); })
     .filter(Boolean);

@@ -6,10 +6,10 @@
 
 ```
 music6_site/
-├── index.html               # 단일 페이지 (헤더 · 히어로 · 강점 · 소개 · 섭외 분야 · 장르 · 절차 · 제휴 · FAQ · 문의 · 푸터)
+├── index.html               # 단일 페이지 (헤더 · 히어로 · COMPANY · BUSINESS AREAS · PROCESS · PARTNERSHIP · OFFICIAL CHANNELS · 푸터)
 ├── assets/
-│   ├── css/style.css        # 전체 스타일 (반응형 · 모션 · 모바일 하단 고정 바)
-│   ├── js/main.js           # 헤더 스크롤 · 모바일 드로어 · 스크롤 등장 · 스크롤 스파이 · 장르 탭 · FAQ 아코디언
+│   ├── css/style.css        # 전체 스타일 (매트 블랙 모노크롬 · 반응형 · 모션 · 모바일 하단 고정 바)
+│   ├── js/main.js           # 헤더 스크롤 · 모바일 드로어 · 스크롤 등장 · 스크롤 스파이
 │   └── img/                 # 자체 제작 연출 이미지 · OG 이미지 · 파비콘
 ├── robots.txt
 ├── .nojekyll
@@ -26,12 +26,12 @@ python3 -m http.server 8000
 
 ## 배포 메모
 
-- GitHub 저장소를 만들고 `origin`을 연결한 뒤 첫 푸시하면 GitHub Pages 등 정적 호스팅에 바로 배포할 수 있습니다.
-- 도메인이 확정되면 `index.html`의 `og:image`, `twitter:image`를 절대 URL로 바꾸고 `og:url`을 추가해 주세요. (현재는 상대 경로)
-- 외부 의존성은 Google Fonts(Noto Serif KR · Noto Sans KR · Cormorant Garamond)뿐이며, 로드가 지연되어도 시스템 한글 폰트로 자연스럽게 대체됩니다.
+- GitHub Pages(저장소 `music6`, `main` 브랜치)에 푸시하면 자동 배포됩니다: https://insun1024-cloud.github.io/music6/
+- 외부 의존성은 Google Fonts(Inter · Noto Sans KR)뿐이며, 로드가 지연되어도 시스템 산세리프 폰트로 자연스럽게 대체됩니다.
+- 디자인 톤: 순수 매트 블랙(#050505) · 차콜(#111111) · 화이트(#f5f5f5) · 실버(#8c8c8c)의 무채색 모노크롬 에디토리얼.
 - 배경음악·동영상·외부 추적 스크립트는 넣지 않았습니다.
 
-## 섭외 채널
+## 공식 채널
 
 - 카카오톡 1:1 오픈채팅: https://open.kakao.com/o/s4uglyXi
 - 이메일: music6ent@gmail.com
