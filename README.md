@@ -8,9 +8,9 @@
 music6_site/
 ├── index.html               # 단일 페이지 (헤더 · 히어로 · COMPANY · BUSINESS AREAS · PROCESS · PARTNERSHIP · OFFICIAL CHANNELS · 푸터)
 ├── assets/
-│   ├── css/style.css        # 전체 스타일 (매트 블랙 모노크롬 · 반응형 · 모션 · 모바일 하단 고정 바)
+│   ├── css/style.css        # 전체 스타일 (딥 네이비 × 아이보리 × 매트 골드 헤어라인 · 반응형 · 모션 · 모바일 하단 고정 바)
 │   ├── js/main.js           # 헤더 스크롤 · 모바일 드로어 · 스크롤 등장 · 스크롤 스파이
-│   └── img/                 # 자체 제작 연출 이미지 · 시그니처 M6 로고(SVG/PNG) · OG 이미지 · 파비콘
+│   └── img/                 # 자체 제작 연출 이미지 · 시그니처 M6 브랜드 로고(순수 SVG) · OG 이미지 · 파비콘
 ├── robots.txt
 ├── .nojekyll
 ├── IMAGE_CREDITS.md         # 사용 이미지 출처표
@@ -28,8 +28,8 @@ python3 -m http.server 8000
 
 - GitHub Pages(저장소 `music6`, `main` 브랜치)에 푸시하면 자동 배포됩니다: https://insun1024-cloud.github.io/music6/
 - 외부 의존성은 Google Fonts(Inter · Noto Sans KR)뿐이며, 로드가 지연되어도 시스템 산세리프 폰트로 자연스럽게 대체됩니다.
-- 디자인 톤: 순수 매트 블랙(#050505) · 차콜(#111111) · 화이트(#f5f5f5) · 실버(#8c8c8c)의 무채색 모노크롬 에디토리얼.
-- 로고: `blog.naver.com/music-6` 시그니처 M+6 모노그램을 뮤직6 메인 로고 4000×4000 원본에서 벡터 추적한 모노톤 SVG — 화이트(#f5f5f5) + 실버(#b8b8b8) 2톤, 배경 투명. 헤더·푸터·디지털 명함·파비콘·OG 이미지에 공통 사용.
+- 디자인 톤: 블로그(`blog.naver.com/music-6`)와 이어지는 **딥 네이비**(#080f1d ~ #081221), 카드 표면(#0c172a ~ #101f36), **아이보리 화이트**(#f4f1ea), 뮤트 실버(#9aa6b8), **매트 샴페인 골드**(#c9a96e) 1px 헤어라인·인덱스·`6` 포인트의 고급 에디토리얼. (v4)
+- 로고: `blog.naver.com/music-6` 시그니처 M+6 모노그램을 뮤직6 메인 로고 4000×4000 원본에서 벡터 추적한 **순수 SVG 벡터** — `M` + `MUSIC`은 아이보리(#f4f1ea), `6`은 매트 샴페인 골드(#c9a96e). `m6-mark-brand.svg`(모노그램) · `m6-logo-brand.svg`(락업)를 헤더·히어로·디지털 명함·푸터·파비콘·OG 이미지에 공통 사용.
 - 배경음악·동영상·외부 추적 스크립트는 넣지 않았습니다.
 
 ## 공식 채널
