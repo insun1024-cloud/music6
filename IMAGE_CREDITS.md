@@ -11,7 +11,7 @@
 | `assets/img/area_univ.jpg` | 섭외 분야 02 | 어두운 강당 무대와 화이트 조명 라인 | 자체 생성 이미지 (AI, `images` 도구) |
 | `assets/img/area_corporate.jpg` | 섭외 분야 03 | 차콜 커튼과 화이트 스포트라이트의 연회장 무대 | 자체 생성 이미지 (AI, `images` 도구) |
 | `assets/img/area_opening.jpg` | 섭외 분야 04 | 스포트라이트가 비치는 검은 단상 | 자체 생성 이미지 (AI, `images` 도구) |
-| `assets/img/area_mc.jpg` | 섭외 분야 05 | 어두운 무대 위 스탠드 마이크 | 자체 생성 이미지 (AI, `images` 도구) |
+| `assets/img/area_artist.jpg` | 섭외 분야 05 | 어두운 무대 위 스탠드 마이크 | 자체 생성 이미지 (AI, `images` 도구) |
 | `assets/img/m6-mark-brand.svg` · `m6-mark-brand.png` | 헤더 · 히어로 · 파트너 카드 · 디지털 명함(워터마크) · 푸터 | 시그니처 M+6 모노그램 마크 — M 아이보리 #f4f1ea · 6 샴페인 골드 #c9a96e, 투명 배경, 순수 SVG 벡터 | 뮤직6 메인 로고 4000×4000 원본을 벡터 추적 후 브랜드 2색 적용 |
 | `assets/img/m6-logo-brand.svg` · `m6-logo-brand.png` | OG 이미지 · 외부 공유용 | 시그니처 M6 락업(모노그램 + MUSIC 6 워드마크) — 아이보리 · 샴페인 골드, 투명 배경, 순수 SVG 벡터 | 뮤직6 메인 로고 4000×4000 원본을 벡터 추적 후 브랜드 2색 적용 |
 | `assets/img/og-image.png` | SNS 공유 미리보기 (OG) | 딥 네이비 + 골드 헤어라인 프레임 + 시그니처 M6 락업(아이보리 · 골드) + 슬로건 | 자체 제작 (1200×630) |
