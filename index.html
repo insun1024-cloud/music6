@@ -110,12 +110,20 @@
       </div>
 
       <div class="hero-inner container">
-        <p class="hero-eyebrow"><span class="hair" aria-hidden="true"></span>ENTERTAINMENT AGENCY<span class="hair" aria-hidden="true"></span></p>
-        <img class="hero-mark" src="assets/img/m6-mark-brand.svg" width="1227" height="907" alt="" aria-hidden="true">
-        <h1 class="hero-title">MUSIC6</h1>
-        <span class="hero-rule" aria-hidden="true"></span>
-        <p class="hero-sub">Connecting Artists, Stages &amp; Audiences.</p>
-        <p class="hero-desc">아티스트와 무대, 사람을 잇는 엔터테인먼트 에이전시.</p>
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span class="hair" aria-hidden="true"></span>ENTERTAINMENT AGENCY</p>
+          <h1 class="hero-title">MUSIC6</h1>
+          <span class="hero-rule" aria-hidden="true"></span>
+          <p class="hero-sub">Connecting Artists, Stages &amp; Audiences.</p>
+          <p class="hero-desc">아티스트와 무대, 사람을 잇는 엔터테인먼트 에이전시.</p>
+        </div>
+
+        <div class="hero-sculpt">
+          <div class="sculpt-stage" id="sculptStage">
+            <canvas class="sculpt-canvas" id="sculptCanvas" aria-hidden="true"></canvas>
+            <img class="sculpt-fallback" src="assets/img/m6-mark-brand.svg" width="1227" height="907" loading="eager" decoding="async" alt="" aria-hidden="true">
+          </div>
+        </div>
       </div>
 
       <div class="hero-foot container">
@@ -471,5 +479,7 @@
 
   <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/m6-sculpt-data.js" defer></script>
+  <script src="assets/js/m6-sculpt.js" defer></script>
 </body>
 </html>
