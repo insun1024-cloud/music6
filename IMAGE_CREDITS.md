@@ -12,8 +12,12 @@
 | `assets/img/area_corporate.jpg` | 섭외 분야 03 | 차콜 커튼과 화이트 스포트라이트의 연회장 무대 | 자체 생성 이미지 (AI, `images` 도구) |
 | `assets/img/area_opening.jpg` | 섭외 분야 04 | 스포트라이트가 비치는 검은 단상 | 자체 생성 이미지 (AI, `images` 도구) |
 | `assets/img/area_mc.jpg` | 섭외 분야 05 | 어두운 무대 위 스탠드 마이크 | 자체 생성 이미지 (AI, `images` 도구) |
-| `assets/img/og-image.jpg` | SNS 공유 미리보기 (OG) | 미니멀 히어로 + 화이트 M6 MUSIC6 모노그램 | 자체 생성 이미지 기반 자체 제작 |
-| `assets/img/favicon.svg`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` | 파비콘 | 블랙 바탕 · 화이트 프레임 M6 모노그램 | 자체 제작 |
+| `assets/img/m6-logo-white.svg` · `m6-logo-white.png` | 헤더 · OG · 외부 공유용 | 시그니처 M6 로고(모노그램 + MUSIC 6) 화이트 #f5f5f5 · 실버 #b8b8b8, 투명 배경 | 뮤직6 메인 로고 4000×4000 원본을 벡터 추적해 모노톤 변환 |
+| `assets/img/m6-logo-black.svg` · `m6-logo-black.png` | 밝은 배경용 | 시그니처 M6 로고 블랙 #0a0a0a · 그레이 #8a8a8a, 투명 배경 | 뮤직6 메인 로고 4000×4000 원본을 벡터 추적해 모노톤 변환 |
+| `assets/img/m6-mark-white.svg` · `m6-mark-white.png` | 헤더 · 푸터 · 디지털 명함 · 파트너 카드 | M+6 모노그램 마크만 (화이트 · 실버) | 뮤직6 메인 로고 4000×4000 원본을 벡터 추적해 모노톤 변환 |
+| `assets/img/m6-mark-black.svg` · `m6-mark-black.png` | 밝은 배경용 | M+6 모노그램 마크만 (블랙 · 그레이) | 뮤직6 메인 로고 4000×4000 원본을 벡터 추적해 모노톤 변환 |
+| `assets/img/og-image.jpg` | SNS 공유 미리보기 (OG) | 매트 블랙 + 중앙 시그니처 모노톤 M6 로고 + MUSIC 6 + 슬로건 | 자체 제작 (1200×630) |
+| `assets/img/favicon.svg`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` | 파비콘 | 블랙 라운드 스퀘어 · 시그니처 M+6 모노그램 (화이트 · 실버) | 자체 제작 |
 
 ## 제작 원칙
 

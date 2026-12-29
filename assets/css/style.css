@@ -204,18 +204,11 @@ button { font: inherit; color: inherit; }
   flex: none;
 }
 .brand-mark {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  border: 1.5px solid var(--fg);
-  color: var(--fg);
-  font-family: var(--font-en);
-  font-size: 18px;
-  font-weight: 800;
-  letter-spacing: -0.06em;
-  line-height: 1;
-  padding-right: 2px;
+  display: block;
+  flex: none;
+  height: 34px;
+  width: auto;
+  object-fit: contain;
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
 .brand-name {
@@ -1045,15 +1038,10 @@ button { font: inherit; color: inherit; }
   color: var(--muted);
 }
 .partner-card-mark {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  color: var(--fg);
+  display: block;
+  flex: none;
+  height: 30px;
+  width: auto;
 }
 .partner-card-title {
   margin: 30px 0 14px;
@@ -1240,16 +1228,14 @@ button { font: inherit; color: inherit; }
   background: var(--bg-3);
 }
 .biz-card::after {
-  content: "M6";
+  content: "";
   position: absolute;
   right: 26px;
-  bottom: -44px;
-  font-family: var(--font-en);
-  font-size: 190px;
-  font-weight: 700;
-  letter-spacing: -0.05em;
-  line-height: 1;
-  color: rgba(255, 255, 255, 0.035);
+  bottom: -58px;
+  width: 360px;
+  height: 266px;
+  background: url("../img/m6-mark-white.svg") no-repeat center / contain;
+  opacity: 0.055;
   pointer-events: none;
   user-select: none;
 }
@@ -1263,18 +1249,9 @@ button { font: inherit; color: inherit; }
 .biz-card-brand { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .biz-mark {
   flex: none;
-  display: grid;
-  place-items: center;
-  width: 68px;
-  height: 68px;
-  border: 1.5px solid var(--fg);
-  color: var(--fg);
-  font-family: var(--font-en);
-  font-size: 28px;
-  font-weight: 800;
-  letter-spacing: -0.06em;
-  line-height: 1;
-  padding-right: 3px;
+  display: block;
+  height: 58px;
+  width: auto;
 }
 .biz-name { font-family: var(--font-en); font-size: 28px; font-weight: 700; letter-spacing: 0.22em; line-height: 1; }
 .biz-sub { margin-top: 9px; font-family: var(--font-en); font-size: 9.5px; font-weight: 500; letter-spacing: 0.28em; color: var(--muted); }
@@ -1316,7 +1293,7 @@ button { font: inherit; color: inherit; }
   justify-content: space-between;
   gap: 32px 44px;
 }
-.brand--footer .brand-mark { width: 44px; height: 44px; font-size: 19px; }
+.brand--footer .brand-mark { height: 38px; width: auto; }
 .brand--footer .brand-name { font-size: 20px; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 0; align-items: center; }
 .footer-nav a { color: var(--muted); font-family: var(--font-en); font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-decoration: none; transition: color 0.3s; }
@@ -1383,7 +1360,7 @@ button { font: inherit; color: inherit; }
   :root { --header-h: 76px; }
   .header-nav { display: none; }
   .menu-toggle { display: inline-flex; }
-  .brand-mark { width: 38px; height: 38px; font-size: 16px; }
+  .brand-mark { height: 30px; width: auto; }
   .brand-name { font-size: 19px; }
 
   .about-grid { grid-template-columns: 1fr; gap: 56px; }
@@ -1482,7 +1459,7 @@ button { font: inherit; color: inherit; }
   .faq-panel-inner p { padding: 0 4px 24px 34px; font-size: 14px; }
 
   .biz-card-brand { gap: 14px; }
-  .biz-mark { width: 52px; height: 52px; font-size: 20px; }
+  .biz-mark { height: 44px; width: auto; }
   .biz-name { font-size: 22px; }
   .biz-card-tag { margin-left: 0; width: 100%; display: inline-block; }
   .biz-row { grid-template-columns: 96px 1fr; gap: 8px; }
@@ -1505,7 +1482,7 @@ button { font: inherit; color: inherit; }
 
 @media (max-width: 420px) {
   .brand { gap: 11px; }
-  .brand-mark { width: 38px; height: 38px; font-size: 16px; }
+  .brand-mark { height: 28px; width: auto; }
   .brand-name { font-size: 17px; letter-spacing: 0.18em; }
   .brand-sub { letter-spacing: 0.24em; font-size: 8px; }
   .hero-eyebrow { font-size: 8.5px; letter-spacing: 0.2em; gap: 0; }
